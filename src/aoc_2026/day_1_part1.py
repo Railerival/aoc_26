@@ -1,6 +1,6 @@
 from pathlib import Path
 
-INPUT_DIR = "/home/rai/Desktop/dev_folder/Dev/Python/aoc_26/assets/day_1_input.txt"
+INPUT_DIR = "/home/rai/Desktop/dev_folder/Dev/Python/aoc_26/assets/day_1_part1_input.txt"
 INPUT_PATH = Path(INPUT_DIR)
 
 with open(INPUT_PATH, "r") as file:
@@ -18,7 +18,7 @@ def update_counter():
             object_counter_dict[item] = 1
 
 update_counter()
-object_counter_dict = dict(sorted(object_counter_dict.items(), key=lambda item: item[1], reverse = True))
+object_counter_dict = dict(sorted(object_counter_dict.items(), key=lambda item: item[1], reverse=True))
 print(object_counter_dict)
 count = 3
 pdt = 1
